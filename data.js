@@ -63,32 +63,58 @@ window.PORTFOLIO_DATA = {
       ],
     },
     {
-      id: "siemens-healthineers",
+id: "siemens-healthineers",
       category: "ux",
       categoryLabel: "UI / UX",
-      title: "Siemens Healthineers",
-      subtitle: "CT & medical imaging workstation UI, human-factors engineering, and VR/HoloLens usability validation.",
+      title: "Siemens Healthineers CT",
+      subtitle:
+        "End-to-end CT exam preparation UI, Fast 3D camera interaction, and IEC/FDA usability engineering workflows.",
       role: "UX Designer · R&D & Human Factors",
       year: "2023 – 2024",
-      impact: "30% Faster Test Workflow",
-      tags: ["MedTech", "Human Factors", "Regulatory Compliance", "VR / AR Simulation"],
+      impact: "10+ UX Upgrades · 30% Faster V&V Workflow",
+      tags: ["MedTech", "CT Console UI", "myExam Compass", "Human Factors", "IEC 62366 V&V"],
       cover: "assets/siemens-cover.webp",
       accent: "#009999",
       overview:
-        "Partnered with R&D teams across CT imaging systems (ARTIS icono), clinical software interfaces, and patient-facing apps to reduce clinical operation errors.",
+        "Embedded within Siemens Healthineers R&D to bridge regulatory human-factors engineering with clinical CT workstation UI—optimizing the high-frequency Exam Preparation workflow and standardizing usability V&V across product lifecycle gates.",
       challenge:
-        "High-stakes diagnostic hardware and software demand strict regulatory compliance (IEC/FDA usability engineering) while keeping complex clinical workflows intuitive under pressure.",
+        "CT technologists operate under high time pressure in dimly lit control rooms, balancing protocol selection, patient positioning, and radiation dose safety. Simultaneously, every UI iteration must satisfy strict IEC/FDA usability engineering milestones without bottlenecking R&D delivery.",
       approach: [
-        "Led hardware-software human-factors optimization and clinical UI iterations for CT consoles and companion mobile apps.",
-        "Executed hands-on and VR/HoloLens simulated usability tests, authoring full English-language analytical reports.",
-        "Streamlined verification, validation (V&V), and medical-device compliance documentation workflows.",
+        "Mapped the end-to-end Usability Engineering (UE) task flow across 6 R&D lifecycle gates (Product Scope → Validation), aligning Use Specifications, Hazard Analysis, and Formative/Summative Evaluations with engineering milestones.",
+        "Designed the dark-mode 'Prepare Exam' console UI to reduce cognitive load: pairing Protocol Selection with real-time Topogram dose telemetry (CTDIvol, DLP, SSDE) and 'myExam Compass' decision-support prompts.",
+        "Explored progressive disclosure patterns for the Fast 3D Camera mode—iterating across left-icon, right-icon, and tab-based switching while compacting secondary controls (Table Movement, API) to prioritize direct scan-range manipulation.",
       ],
       outcome:
-        "Delivered 10+ validated UX improvements across imaging consoles and digital touchpoints while cutting usability test workflow overhead by 30%.",
+        "Shipped 10+ validated UX improvements across CT consoles and digital touchpoints, streamlined clinical usability testing workflows by 30%, and delivered audit-ready Usability Engineering Files.",
       gallery: [
-        { src: "assets/siemens-1.webp", caption: "ARTIS icono hardware-software ecosystem & CT console UI" },
-        { src: "assets/siemens-2.webp", caption: "Clinical scheduling dashboards & companion patient mobile interface" },
-        { src: "assets/siemens-3.webp", caption: "Human-factors testing, VR workflow simulation & HoloLens rendering study" },
+        {
+          src: "assets/Frame138.jpg",
+          caption: "Lifecycle UE Roadmap — Embedding usability engineering & V&V deliverables across R1–R5 R&D stage gates",
+        },
+        {
+          src: "assets/Frame37.jpg",
+          caption: "Usability Engineering Task Matrix — Input/output structure spanning risk assessment, formative & summative evaluations",
+        },
+        {
+          src: "assets/1.jpg",
+          caption: "Standard Preparation (Left Camera Entry) — Protocol selection, patient orientation presets, live dose telemetry & myExam Compass",
+        },
+        {
+          src: "assets/5.jpg",
+          caption: "Fast 3D Active (Left Camera Toggle) — Direct scan-range manipulation with compacted Table Movement & API controls",
+        },
+        {
+          src: "assets/6.jpg",
+          caption: "Standard Preparation (Right Utility Cluster) — Grouping camera and parameter controls on the right header for cleaner visual hierarchy",
+        },
+        {
+          src: "assets/2.jpg",
+          caption: "Fast 3D Active (Right Utility Cluster) — Dedicated 'Fast 3D' header state maximizing viewport space during positioning",
+        },
+        {
+          src: "assets/4.jpg",
+          caption: "Fast 3D Exploration (Tab Switching Pattern) — Explicit 'Preparation | Fast 3D' tab navigation tested to improve mode discoverability",
+        },
       ],
     },
     {
