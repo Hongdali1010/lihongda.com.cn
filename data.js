@@ -225,4 +225,169 @@ window.PORTFOLIO_DATA = {
       challenge:
         "Standard emergency kits are scattered, hard to locate during sudden tremors, and offer no structural shelter.",
       approach: [
-        "Surveyed household disaster preparedness
+"Surveyed household disaster preparedness gaps and analyzed golden-hour survival priorities (air, water, shelter, signaling).",
+        "Engineered a high-strength triangular protective frame with modular compartments for water, rations, and rescue alerts.",
+      ],
+      outcome:
+        "Delivered full industrial design specifications, ergonomic scenarios, and rapid-deployment interaction flows.",
+      gallery: [
+        { src: "assets/rescue-1.webp", caption: "Disaster research, user interviews & survival priorities" },
+        { src: "assets/rescue-2.webp", caption: "Structural sketches ('Triangle of Life' protection) & final concept" },
+      ],
+    },
+
+    // ======================== CONCEPT DESIGN ========================
+    {
+      id: "jdl-logistics-robots",
+      category: "concept",
+      categoryLabel: "Concept Design",
+      title: "JDL Winter Olympics Logistics Robots",
+      subtitle: "Modular low-carbon autonomous robot system for precise delivery in dense Olympic venues.",
+      role: "Product Designer · JD Logistics",
+      year: "2020 – 2021",
+      impact: "10+ 3D Models · 5+ Modular Features",
+      tags: ["Robotics", "Modular Hardware", "Rhino & KeyShot", "Low-Carbon Logistics"],
+      cover: "assets/jdl-cover.webp",
+      accent: "#E11D48",
+      overview:
+        "Revamped the last-mile logistics system for the 2022 Beijing Winter Olympics using modular, collaborative autonomous delivery units.",
+      challenge:
+        "Dense, snow-covered venue environments demanded nimble autonomous transport capable of switching seamlessly between cargo crates and personnel assistance.",
+      approach: [
+        "Benchmarked 20+ global logistics robotics competitors to define a commercially viable, low-carbon modular architecture.",
+        "Built 10+ high-precision Rhino & KeyShot 3D models and co-authored engineering manufacturing feasibility manuals.",
+      ],
+      outcome:
+        "Delivered 5+ system-integrated modular accessories enabling precise multi-scenario transport across Olympic venues.",
+      gallery: [
+        { src: "assets/jdl-1.webp", caption: "2022 Beijing Winter Olympics outdoor autonomous fleet scenario" },
+        { src: "assets/jdl-2.webp", caption: "Modular swappable attachments & human-scale ergonomics" },
+        { src: "assets/jdl-3.webp", caption: "Chassis mechanics, wheel system & technical detail views" },
+      ],
+    },
+    {
+      id: "intelligent-wheelchair",
+      category: "concept",
+      categoryLabel: "Concept Design",
+      title: "Intelligent Modular Wheelchair",
+      subtitle: "Human-centered mobility system with automated indoor/outdoor chassis swap and companion App.",
+      role: "Concept & HCI Designer",
+      year: "2020",
+      impact: "Dual-Chassis Automated Swap",
+      tags: ["Assistive Tech", "Smart Hardware", "Companion App", "HCI"],
+      cover: "assets/wheelchair-cover.webp",
+      accent: "#94A3B8",
+      overview:
+        "Designed for individuals with lower-limb disabilities below the fourth thoracic vertebra, elevating comfort, dignity, and seamless indoor-to-outdoor transitions.",
+      challenge:
+        "Conventional wheelchairs force users to transfer manually between compact indoor seats and rugged outdoor frames, creating safety risks and daily fatigue.",
+      approach: [
+        "Engineered an electric push-rod lift paired with an automated docking mechanism that swaps indoor and outdoor wheelbases without leaving the seat.",
+        "Designed a companion mobile App controlling seat elevation, mode switching, smart charging, and one-tap SOS emergency contact.",
+      ],
+      outcome:
+        "Validated mechanical geometry via physical scale prototypes, 3D renderings, and tactile armrest control modules.",
+      gallery: [
+        { src: "assets/wheelchair-1.webp", caption: "Automated chassis replacement mechanism & indoor living scenario" },
+        { src: "assets/wheelchair-2.webp", caption: "Design sketches, scale prototype & armrest control interface" },
+      ],
+    },
+    {
+      id: "future-of-farming",
+      category: "concept",
+      categoryLabel: "Concept Design",
+      title: "The Future of Farming",
+      subtitle: "Closed-loop home appliance converting daily kitchen waste into smart indoor hydroponic growth.",
+      role: "Industrial & System Designer",
+      year: "2020",
+      impact: "Closed-Loop Eco Appliance",
+      tags: ["Sustainability", "Smart Home", "IoT System", "Industrial Design"],
+      cover: "assets/farming-cover.webp",
+      accent: "#34D399",
+      overview:
+        "Addresses the 6M+ tons of annual urban Chinese kitchen waste by turning household organic scraps into nutrient-rich compost and purified water for home vegetable cultivation.",
+      challenge:
+        "Kitchen waste has 70%–90% water content, rots rapidly, clogs drains, and traditionally takes 3–6 months to compost—discouraging urban families from recycling.",
+      approach: [
+        "Mapped household disposal habits and designed a 3-layer vertical unit: automatic light-sensing planting zone, rapid crushing/fermentation chamber, and greywater purification base.",
+        "Balanced automated sensor control with simple manual modes for daily family usability.",
+      ],
+      outcome:
+        "Prototyped and tested the closed-loop composting and indoor cultivation workflow into a clean kitchen-ready appliance concept.",
+      gallery: [
+        { src: "assets/farming-1.webp", caption: "Urban kitchen waste research, user interviews & pain points" },
+        { src: "assets/farming-2.webp", caption: "Closed-loop system flow, persona & sensor architecture" },
+        { src: "assets/farming-3.webp", caption: "3-layer appliance breakdown & prototype testing" },
+      ],
+    },
+  ],
+
+  experience: [
+    {
+      company: "China Construction Bank",
+      role: "Product Manager",
+      period: "2024.05 – 2025.09",
+      location: "Shanghai",
+      logo: "assets/logo-ccb.webp",
+      initials: "CCB",
+      highlights: [
+        "Redesigned the inclusive-finance full-loan journey in Figma, lifting online business conversion from <strong>35% to 65%</strong> and cutting document prep time from <strong>72h to 48h</strong>.",
+        "Built a 6-metric Python risk-warning dashboard cross-checking multi-source data, proactively flagging <strong>3 high-risk clients</strong>.",
+        "Scaled SME acquisition via big-data APIs & WeCom automation, serving <strong>300+ yearly clients</strong> (40% new users) while boosting online applications by <strong>50%</strong> and screening efficiency by <strong>70%</strong>.",
+      ],
+    },
+    {
+      company: "Siemens Healthineers",
+      role: "UX Designer",
+      period: "2023.05 – 2024.05",
+      location: "United States",
+      logo: "assets/logo-siemens.webp",
+      initials: "SH",
+      highlights: [
+        "Partnered with R&D on CT-software UI iteration and human-factors research to minimize clinical operation errors.",
+        "Executed usability tests, authored English reports, and shipped <strong>10+ UX improvements</strong> across the full product lifecycle.",
+        "Managed medical-device compliance & V&V documentation, optimizing usability testing workflows for a <strong>30% efficiency gain</strong>.",
+      ],
+    },
+    {
+      company: "OnBoard Software",
+      role: "UX Designer",
+      period: "2022.05 – 2023.05",
+      location: "United States",
+      logo: "assets/logo-onboard.webp",
+      initials: "OB",
+      highlights: [
+        "Delivered PRDs and high-fidelity prototypes for a B2B candidate community, launching <strong>2 core differentiated features</strong>.",
+        "Led user interviews, affinity diagramming, and SWOT competitive analysis to validate the product roadmap.",
+        "Conducted heuristic evaluations and usability tests with board administrators, lifting recruitment-flow conversion.",
+      ],
+    },
+    {
+      company: "JD Logistics",
+      role: "Product Designer",
+      period: "2020.06 – 2021.06",
+      location: "China",
+      logo: "assets/logo-jdl.webp",
+      initials: "JDL",
+      highlights: [
+        "Designed <strong>5+ modular, low-carbon features</strong> for the 2022 Beijing Winter Olympic Logistics Robot System for precise dense-space transport.",
+        "Conducted <strong>20+ competitive analyses</strong>, built <strong>10+ Rhino/KeyShot 3D models</strong>, and co-authored engineering feasibility & manufacturing manuals.",
+      ],
+    },
+  ],
+
+  education: [
+    {
+      school: "Purdue University",
+      degree: "M.S. in Computer Graphics Technology (HCI)",
+      period: "2021 – 2023",
+      location: "United States",
+    },
+    {
+      school: "Inner Mongolia University of Technology",
+      degree: "B.S. in Industrial Design",
+      period: "2016 – 2020",
+      location: "China",
+    },
+  ],
+};
