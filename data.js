@@ -59,31 +59,31 @@ window.PORTFOLIO_DATA = {
         "Shipped 10+ validated UX improvements across CT consoles and digital touchpoints, streamlined clinical usability testing workflows by 30%, and delivered audit-ready Usability Engineering Files.",
       gallery: [
         {
-          src: "assets/Frame138.jpg",
+          src: "assets/Frame138.svg",
           caption: "Lifecycle UE Roadmap — Embedding usability engineering & V&V deliverables across R1–R5 R&D stage gates",
         },
         {
-          src: "assets/Frame37.jpg",
+          src: "assets/Frame37.svg",
           caption: "Usability Engineering Task Matrix — Input/output structure spanning risk assessment, formative & summative evaluations",
         },
         {
-          src: "assets/1.jpg",
+          src: "assets/1.svg",
           caption: "Standard Preparation (Left Camera Entry) — Protocol selection, patient orientation presets, live dose telemetry & myExam Compass",
         },
         {
-          src: "assets/5.jpg",
+          src: "assets/5.svg",
           caption: "Fast 3D Active (Left Camera Toggle) — Direct scan-range manipulation with compacted Table Movement & API controls",
         },
         {
-          src: "assets/6.jpg",
+          src: "assets/6.svg",
           caption: "Standard Preparation (Right Utility Cluster) — Grouping camera and parameter controls on the right header for cleaner visual hierarchy",
         },
         {
-          src: "assets/2.jpg",
+          src: "assets/2.svg",
           caption: "Fast 3D Active (Right Utility Cluster) — Dedicated 'Fast 3D' header state maximizing viewport space during positioning",
         },
         {
-          src: "assets/4.jpg",
+          src: "assets/4.svg",
           caption: "Fast 3D Exploration (Tab Switching Pattern) — Explicit 'Preparation | Fast 3D' tab navigation tested to improve mode discoverability",
         },
       ],
