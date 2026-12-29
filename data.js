@@ -16,7 +16,7 @@ window.PORTFOLIO_DATA = {
     introVideo: {
       src: "assets/intro.mp4",
       poster: "assets/avatar.webp",
-      title: "60-Second Self-Introduction",
+      title: "",
       subtitle: "Henry Li (Li Hongda) · Product & UX Specialist",
     },
     location: "Shanghai, China",
@@ -45,38 +45,38 @@ window.PORTFOLIO_DATA = {
       nda: true,
       category: "ux",
       categoryLabel: "Featured · FinTech Product & UX",
-      title: "China Construction Bank · Inclusive Finance",
+      title: "CCB · SME Digital Lending",
       subtitle:
-        "Redesigning the end-to-end SME digital loan journey, Python risk-warning analytics, and WeCom acquisition pipeline under strict banking compliance.",
-      role: "Product Manager · Inclusive Finance Digital Transformation",
+        "Rebuilding SME loan onboarding, WeCom lead screening, and Python post-loan risk checks.",
+      role: "Product Manager · Inclusive Finance",
       year: "2024 – 2025",
       impact: "35% → 65% Online Conversion · 72h → 48h Doc Prep",
-      tags: ["FinTech", "Loan Funnel UX", "Python Risk Dashboard", "Big-Data API & WeCom", "NDA-Sanitized"],
+      tags: ["FinTech", "Loan Funnel UX", "WeCom & APIs", "Python Risk", "NDA"],
       cover: "assets/ccb-cover.webp",
       accent: "#2563EB",
       overview:
-        "Small-business borrowers applying for inclusive-finance loans faced a fragmented, paper-heavy process requiring 72 hours of document preparation and repeated branch visits. On the bank side, relationship managers relied on manual lead screening and disconnected spreadsheets to monitor post-loan risk—limiting both growth velocity and early risk detection.",
+        "Most small-business borrowers started loan applications online, then dropped off halfway through. Gathering paperwork took three days, requirements stayed unclear until a branch visit, and relationship managers still screened leads and tracked post-loan risk manually in spreadsheets.",
       challenge:
-        "In regulated commercial banking, simplifying the user journey cannot weaken credit verification, audit trails, or risk governance. The core challenge was uniting three typically siloed tracks—borrower-facing UX, automated lead acquisition, and post-loan risk intelligence—into one compliant digital operating loop. (Production UI and proprietary credit policies are omitted under NDA; visual boards below reconstruct the verified architecture.)",
+        "In banking, you can't delete steps just to lift conversion—every credit check and audit trail stays mandatory. The real work was moving friction out of the borrower's way without weakening risk control. (Internal screens and client data are omitted under NDA.)",
       approach: [
-        "Redesigned the full inclusive-finance loan journey in Figma: audited drop-off points from pre-qualification to approval, replaced ambiguous paper requirements with a guided dynamic document checklist, and removed redundant offline handoffs—cutting document prep time from 72h to 48h and lifting online conversion from 35% to 65%.",
-        "Built a 6-metric Python risk-warning dashboard that automatically cross-checked internal loan records against multi-source external signals (cashflow variance, leverage exposure, legal alerts, invoice continuity, entity changes, and liquidity buffer), proactively flagging 3 high-risk accounts before default.",
-        "Scaled SME acquisition by integrating enterprise big-data APIs with automated WeCom (Enterprise WeChat) outreach and pre-screening rules—serving 300+ SME clients annually (40% net-new), lifting online applications by 50%, and boosting lead screening efficiency by 70%.",
+        "Loan onboarding redesign (Figma): Audited drop-off points, moved eligibility checks upfront, and replaced static paper lists with tailored document guidance—cutting prep time from 72h to 48h.",
+        "Lead screening & WeCom outreach: Paired big-data APIs with automated WeCom follow-ups so RMs stopped cold-calling unqualified leads, improving screening efficiency by 70% and online applications by 50%.",
+        "Post-loan risk script (Python): Built a 6-metric monitoring tool that cross-checks internal loan ledgers against external tax, legal, and credit signals, catching 3 high-risk accounts early.",
       ],
       outcome:
-        "Delivered measurable commercial and operational impact across the full SME lending lifecycle: online conversion rose from 35% to 65%, document turnaround dropped from 72h to 48h, online applications grew 50%, screening efficiency improved 70% across 300+ annual SME clients, and 3 high-risk clients were intercepted early.",
+        "Online loan conversion climbed from 35% to 65% across 300+ annual SME clients (40% new), shifting both front-end screening and post-loan risk checks from manual spreadsheets to repeatable workflows.",
       gallery: [
         {
           src: "assets/ccb-1.webp",
-          caption: "01 · Loan Journey Blueprint (NDA-Sanitized) — Reconstructed before/after flow showing how API pre-checks and guided document checklists cut prep time from 72h to 48h and lifted conversion from 35% to 65%",
+          caption: "01 · Loan Onboarding — Before/after funnel and turnaround comparison (NDA-sanitized)",
         },
         {
           src: "assets/ccb-2.webp",
-          caption: "02 · 6-Metric Python Risk-Warning Dashboard (Conceptual Wireframe) — Automated multi-source cross-checking architecture that replaced manual spreadsheet audits and proactively flagged 3 high-risk accounts",
+          caption: "02 · Post-Loan Risk Monitor — 6-metric Python cross-check logic (conceptual wireframe)",
         },
         {
           src: "assets/ccb-3.webp",
-          caption: "03 · Big-Data API & WeCom SME Growth Loop (NDA-Sanitized) — Automated lead pre-screening and WeCom touchpoint cadence scaling annual coverage to 300+ SMEs (+50% online apps, +70% screening efficiency)",
+          caption: "03 · SME Acquisition Flow — Big-data API pre-screening and WeCom outreach",
         },
       ],
     },
