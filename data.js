@@ -32,97 +32,110 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
-    // ======================== UI / UX ========================
+    // ======================== FEATURED · UI / UX ========================
     {
       id: "siemens-healthineers",
+      featured: true,
       category: "ux",
-      categoryLabel: "UI / UX",
+      categoryLabel: "Featured · MedTech UX",
       title: "Siemens Healthineers CT",
       subtitle:
-        "End-to-end CT exam preparation UI, Fast 3D camera interaction, and IEC/FDA usability engineering workflows.",
-      role: "UX Designer · R&D & Human Factors",
+        "Redesigning high-pressure CT exam preparation and Fast 3D camera controls while embedding IEC/FDA usability engineering into R&D stage gates.",
+      role: "Human Factors & UX Designer · R&D",
       year: "2023 – 2024",
-      impact: "10+ UX Upgrades · 30% Faster V&V Workflow",
-      tags: ["MedTech", "CT Console UI", "myExam Compass", "Human Factors", "IEC 62366 V&V"],
+      impact: "10+ UX Upgrades · 30% Faster Usability Testing",
+      tags: ["MedTech", "CT Console UI", "Fast 3D Interaction", "Human Factors", "IEC 62366 / V&V"],
       cover: "assets/siemens-cover.webp",
       accent: "#009999",
       overview:
-        "Embedded within Siemens Healthineers R&D to bridge regulatory human-factors engineering with clinical CT workstation UI—optimizing the high-frequency Exam Preparation workflow and standardizing usability V&V across product lifecycle gates.",
+        "In a CT control room, technologists juggle patient positioning, protocol selection, and dose checks in seconds—inside a dimly lit room where one wrong click can trigger rescans or unnecessary radiation. Working alongside R&D and Concept Engineers, I tackled this from two angles: reworking the clinical 'Prepare Exam' UI and restructuring how Usability Engineering (UE) fits into R&D delivery.",
       challenge:
-        "CT technologists operate under high time pressure in dimly lit control rooms, balancing protocol selection, patient positioning, and radiation dose safety. Simultaneously, every UI iteration must satisfy strict IEC/FDA usability engineering milestones without bottlenecking R&D delivery.",
+        "Two tensions shaped every decision. Clinically, introducing a Fast 3D camera view risked crowding out critical scan settings and live dose telemetry on an already dense workstation. Organizationally, usability testing and compliance files were often treated as late-stage checklists rather than built into R&D milestones—creating avoidable rework before Verification & Validation (V&V).",
       approach: [
-        "Mapped the end-to-end Usability Engineering (UE) task flow across 6 R&D lifecycle gates (Product Scope → Validation), aligning Use Specifications, Hazard Analysis, and Formative/Summative Evaluations with engineering milestones.",
-        "Designed the dark-mode 'Prepare Exam' console UI to reduce cognitive load: pairing Protocol Selection with real-time Topogram dose telemetry (CTDIvol, DLP, SSDE) and 'myExam Compass' decision-support prompts.",
-        "Explored progressive disclosure patterns for the Fast 3D Camera mode—iterating across left-icon, right-icon, and tab-based switching while compacting secondary controls (Table Movement, API) to prioritize direct scan-range manipulation.",
+        "Structured the dark-mode 'Prepare Exam' console around clinical scan order: keeping Protocol Selection, visual Patient Orientation, and live Topogram dose readouts (Eff.mAs, CTDIvol, DLP, SSDE) persistently visible while using 'myExam Compass' (breath-hold, contrast, side preference) to turn complex clinical judgment into fast single-choice prompts.",
+        "Iterated three navigation patterns for activating the Fast 3D camera—comparing a left header toggle, a right-aligned utility cluster, and explicit 'Preparation | Fast 3D' text tabs—while collapsing secondary parameters (Table Movement, API) into compact controls so the 3D scan box owns maximum viewport space.",
+        "Visualized and rebuilt the end-to-end Usability Engineering task flow across 6 R&D lifecycle phases (Product Scope through Validation, R1–R5 gates), tying Use Specifications, Hazard Analysis, Formative/Summative Evaluations, and Usability Engineering Files directly to engineering handoffs.",
       ],
       outcome:
-        "Shipped 10+ validated UX improvements across CT consoles and digital touchpoints, streamlined clinical usability testing workflows by 30%, and delivered audit-ready Usability Engineering Files.",
+        "Shipped 10+ validated UX improvements across CT consoles and digital touchpoints, reduced usability testing workflow overhead by 30%, and delivered English usability evaluation reports and audit-ready V&V documentation.",
       gallery: [
         {
           src: "assets/Frame138.svg",
-          caption: "Lifecycle UE Roadmap — Embedding usability engineering & V&V deliverables across R1–R5 R&D stage gates",
+          caption: "01 · Lifecycle UE Roadmap — Embedding usability deliverables into R1–R5 R&D stage gates so human-factors risks are caught in Concept, not Validation",
         },
         {
           src: "assets/Frame37.svg",
-          caption: "Usability Engineering Task Matrix — Input/output structure spanning risk assessment, formative & summative evaluations",
+          caption: "02 · UE Input/Output Matrix — Defining exact handoffs across R&D, Defect Management, and Usability Engineering from Risk Assessment to Proof of Conformity",
         },
         {
           src: "assets/1.svg",
-          caption: "Standard Preparation (Left Camera Entry) — Protocol selection, patient orientation presets, live dose telemetry & myExam Compass",
+          caption: "03 · Standard Exam Prep (Baseline) — Dark-mode hierarchy separating Protocol Selection, visual Patient Orientation, live dose telemetry (CTDIvol/DLP/SSDE), and myExam Compass",
         },
         {
           src: "assets/5.svg",
-          caption: "Fast 3D Active (Left Camera Toggle) — Direct scan-range manipulation with compacted Table Movement & API controls",
+          caption: "04 · Fast 3D Active (Option A: Left Toggle) — Direct 243mm scan-range dragging paired with compacted Table Movement arrows and API toggle switch",
         },
         {
           src: "assets/6.svg",
-          caption: "Standard Preparation (Right Utility Cluster) — Grouping camera and parameter controls on the right header for cleaner visual hierarchy",
+          caption: "05 · Standard Prep (Option B: Right Utility Cluster) — Grouping camera and parameter icons on the top-right to keep the left scan title clean and scannable",
         },
         {
           src: "assets/2.svg",
-          caption: "Fast 3D Active (Right Utility Cluster) — Dedicated 'Fast 3D' header state maximizing viewport space during positioning",
+          caption: "06 · Fast 3D Active (Option B) — Switching the panel header directly to 'Fast 3D' to reinforce mode clarity and maximize viewport focus during positioning",
         },
         {
           src: "assets/4.svg",
-          caption: "Fast 3D Exploration (Tab Switching Pattern) — Explicit 'Preparation | Fast 3D' tab navigation tested to improve mode discoverability",
+          caption: "07 · Fast 3D Exploration (Option C: Explicit Tabs) — Testing 'Preparation | Fast 3D' text tabs against icon toggles to balance mode discoverability with header compactness",
         },
       ],
     },
     {
       id: "onboard-connect",
+      featured: true,
       category: "ux",
-      categoryLabel: "UI / UX",
+      categoryLabel: "Featured · B2B SaaS UX",
       title: "OnBoard Connect",
-      subtitle: "Simplifying B2B board recruiting to expand candidate diversity beyond closed CEO networks.",
+      subtitle:
+        "Breaking the 'Friends of the CEO' bottleneck with a structured B2B candidate community for board recruiting.",
       role: "UX Designer · Purdue Capstone & Industry Sponsor",
       year: "2022 – 2023",
-      impact: "2 Core Features Launched",
-      tags: ["B2B SaaS", "User Research", "Journey Mapping", "SUS & Usability Testing"],
+      impact: "10+ Hi-Fi Prototypes · 2 Core Features Advanced",
+      tags: ["B2B SaaS", "0→1 Product Concept", "User Research", "Heuristic & SUS Testing"],
       cover: "assets/onboard-cover.webp",
       accent: "#6C63FF",
       overview:
-        "Board administrators wanted to diversify board composition beyond personal circles, yet lacked verifiable candidate evidence and structured sourcing workflows.",
+        "Nonprofit and corporate boards routinely aim for broader skills and stronger diversity, yet most seats are still filled through personal referrals—what stakeholders bluntly called the 'Friends of the CEO' loop. Sponsored by OnBoard Software, I led research and UX design for OnBoard Connect, a candidate community built to make external board recruiting structured, verifiable, and repeatable.",
       challenge:
-        "Existing recruiting relied heavily on 'Friends of the CEO', creating diversity bottlenecks and inconsistent candidate evaluation across nonprofit and corporate boards.",
+        "Board administrators weren't short on intent—they lacked proof and process. Without a shared framework to map skill gaps, vet external candidates, or compare profiles side by side, recruiting defaulted back to executive networks. Any new tool also had to fit busy board admins without turning into a bloated HR system.",
       approach: [
-        "Conducted SWOT & competitor analysis alongside stakeholder interviews, observation, and surveys.",
-        "Mapped a 5-stage recruitment journey: Assessing Board Health → Determining Needs → Sourcing → Recruiting → Evaluating.",
-        "Validated navigation, filtering criteria, and new feature concepts via Scenario Testing and System Usability Scale (SUS).",
+        "Built the research foundation from scratch: authored the interview protocol, synthesized stakeholder sessions via affinity diagrams, and ran a SWOT benchmark across 10+ competing platforms to expose where existing governance tools stopped short of sourcing.",
+        "Mapped a 5-stage recruitment lifecycle (Assessing Board Health → Determining Needs → Sourcing → Recruiting → Evaluating) and distilled it into two core product bets: targeted Recruiting Projects (skill & demographic screening) and optional Public Job Postings.",
+        "Delivered 10+ high-fidelity interactive prototypes and ran heuristic evaluations, scenario testing, and SUS usability sessions with 10 experienced board administrators—iterating on navigation, filtering criteria, and candidate evaluation clarity.",
       ],
       outcome:
-        "Delivered OnBoard Connect hi-fi wireframes anchored by two core modules—targeted recruiting Projects (skill & demographic screening) and optional Public Job Postings.",
+        "Validated a streamlined end-to-end sourcing experience that lifted recruitment-flow conversion in usability testing; the two core feature concepts and high-fidelity designs advanced directly into OnBoard's next stage of detailed design.",
       gallery: [
-        { src: "assets/onboard-1.webp", caption: "Research synthesis, stakeholder pain points & 3-milestone roadmap" },
-        { src: "assets/onboard-2.webp", caption: "5-stage board recruitment journey map & scenario evaluation" },
-        { src: "assets/onboard-3.webp", caption: "OnBoard Connect final wireframes & key system definitions" },
+        {
+          src: "assets/onboard-1.webp",
+          caption: "01 · Discovery & Competitive Gaps — Affinity synthesis from stakeholder interviews, SWOT findings across 10+ competitors, and the 3-milestone roadmap",
+        },
+        {
+          src: "assets/onboard-2.webp",
+          caption: "02 · 5-Stage Recruiting Journey — Turning ad-hoc referrals into a structured flow from Board Health assessment to candidate evaluation, tested via scenarios",
+        },
+        {
+          src: "assets/onboard-3.webp",
+          caption: "03 · OnBoard Connect Hi-Fi System — Final wireframes for targeted Recruiting Projects and optional Public Job Postings, refined with 10 experienced board admins",
+        },
       ],
     },
 
-    // ======================== PRODUCT DESIGN ========================
+    // ======================== ARCHIVE · PRODUCT DESIGN ========================
     {
       id: "public-share-bench",
+      featured: false,
       category: "product",
-      categoryLabel: "Product Design",
+      categoryLabel: "Archive · Product Design",
       title: "The Public Share Bench",
       subtitle: "Modular urban park seating balancing social conversation with personal privacy.",
       role: "Industrial Designer",
@@ -150,8 +163,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "layered-bottle",
+      featured: false,
       category: "product",
-      categoryLabel: "Product Design",
+      categoryLabel: "Archive · Product Design",
       title: "The Layered Bottle",
       subtitle: "Medical-grade hydration bottle helping gastric & renal patients control daily water intake.",
       role: "Industrial Designer",
@@ -178,8 +192,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "earthquake-rescue",
+      featured: false,
       category: "product",
-      categoryLabel: "Product Design",
+      categoryLabel: "Archive · Product Design",
       title: "Earthquake Rescue Equipment",
       subtitle: "Compact household emergency protection and survival kit inspired by the 'Triangle of Life'.",
       role: "Industrial Designer",
@@ -204,11 +219,12 @@ window.PORTFOLIO_DATA = {
       ],
     },
 
-    // ======================== CONCEPT DESIGN ========================
+    // ======================== ARCHIVE · CONCEPT DESIGN ========================
     {
       id: "jdl-logistics-robots",
+      featured: false,
       category: "concept",
-      categoryLabel: "Concept Design",
+      categoryLabel: "Archive · Concept Design",
       title: "JDL Winter Olympics Logistics Robots",
       subtitle: "Modular low-carbon autonomous robot system for precise delivery in dense Olympic venues.",
       role: "Product Designer · JD Logistics",
@@ -235,8 +251,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "intelligent-wheelchair",
+      featured: false,
       category: "concept",
-      categoryLabel: "Concept Design",
+      categoryLabel: "Archive · Concept Design",
       title: "Intelligent Modular Wheelchair",
       subtitle: "Human-centered mobility system with automated indoor/outdoor chassis swap and companion App.",
       role: "Concept & HCI Designer",
@@ -262,8 +279,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "future-of-farming",
+      featured: false,
       category: "concept",
-      categoryLabel: "Concept Design",
+      categoryLabel: "Archive · Concept Design",
       title: "The Future of Farming",
       subtitle: "Closed-loop home appliance converting daily kitchen waste into smart indoor hydroponic growth.",
       role: "Industrial & System Designer",
