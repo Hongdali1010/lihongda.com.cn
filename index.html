@@ -1048,7 +1048,7 @@
 
           <div class="video-card" id="intro-video-card">
             <div class="video-stage">
-              <video id="intro-video" controls playsinline preload="metadata" poster="assets/avatar.webp">
+              <video id="intro-video" autoplay muted playsinline controls preload="metadata" poster="assets/avatar.webp">
                 <source id="intro-video-src" src="assets/intro.mp4" type="video/mp4" />
               </video>
               <div class="video-fallback" id="video-fallback">
@@ -1219,6 +1219,8 @@
     if (D.profile.introVideo) {
       const v = $("intro-video");
       const vSrc = $("intro-video-src");
+      v.loop = false;
+      v.muted = true;
       v.poster = D.profile.introVideo.poster || D.profile.avatar;
       vSrc.src = D.profile.introVideo.src;
       v.load();
@@ -1233,6 +1235,10 @@
         v.style.display = "none";
         $("video-fallback").style.display = "flex";
       });
+      v.addEventListener("ended", () => {
+        v.pause();
+      });
+      v.play().catch(() => {});
     }
 
     $("metrics-grid").innerHTML = D.profile.metrics
