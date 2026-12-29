@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Henry Lee — UX & Product Specialist</title>
-  <!-- SEO 基础描述 -->
+  <!-- SEO Description -->
   <meta name="description" content="Henry Lee (李泓达) — Product & UX Specialist. Bridging Human Factors, Compliance & Business Growth across MedTech, B2B SaaS, and FinTech." />
 
-  <!-- Favicon（浏览器标签页图标：免额外图片，直接渲染黑金 HL 徽标） -->
+  <!-- Favicon (Inline SVG HL badge) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23e5a952' font-family='Inter, -apple-system, sans-serif' font-weight='700' font-size='28' letter-spacing='-1'%3EHL%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="https://lihongda.com.cn/assets/avatar.webp" />
 
-  <!-- Open Graph（微信 / LinkedIn / 飞书 / Slack 分享卡片） -->
+  <!-- Open Graph (WeChat / LinkedIn / Slack Share Card) -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lihongda.com.cn/" />
   <meta property="og:site_name" content="Henry Lee Portfolio" />
@@ -19,7 +19,7 @@
   <meta property="og:description" content="Bridging Human Factors, Compliance & Business Growth. Spanning Siemens Healthineers CT systems, US B2B SaaS, and FinTech." />
   <meta property="og:image" content="https://lihongda.com.cn/assets/avatar.webp" />
 
-  <!-- Twitter / X 分享卡片 -->
+  <!-- Twitter / X Share Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Henry Lee · 李泓达 — Product & UX Portfolio" />
   <meta name="twitter:description" content="Bridging Human Factors, Compliance & Business Growth. Spanning Siemens Healthineers CT systems, US B2B SaaS, and FinTech." />
@@ -904,7 +904,7 @@
           <div>
             <div class="section-kicker">Selected Case Studies</div>
             <h2 class="section-title">Featured Works</h2>
-            <p class="section-sub">Core UX & product initiatives spanning regulated MedTech clinical consoles and 0→1 B2B SaaS workflows.</p>
+            <p class="section-sub">Core UX &amp; product initiatives spanning regulated MedTech clinical consoles and 0→1 B2B SaaS workflows.</p>
           </div>
         </div>
         <div class="featured-list" id="featured-list"></div>
@@ -994,6 +994,10 @@
   <script src="./data.js"></script>
   <script>
     const D = window.PORTFOLIO_DATA;
+    if (!D) {
+      document.body.innerHTML = '<div style="max-width:560px;margin:80px auto;padding:24px;font-family:Inter,sans-serif;color:#f4f5f7;line-height:1.7;"><h2>data.js not found</h2><p style="color:#9ca3af;margin-top:8px;">Please place <code>index.html</code> and <code>data.js</code> in the same GitHub repository root folder (or same local folder) and refresh.</p></div>';
+      throw new Error("PORTFOLIO_DATA is missing. Ensure data.js is in the same directory as index.html.");
+    }
     let activeArchiveCategory = "all";
 
     const $ = (id) => document.getElementById(id);
