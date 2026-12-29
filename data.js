@@ -1,18 +1,24 @@
 // =====================================================================
-// Henry Lee (Hongda Li) Portfolio Configuration
-// 修改文案、替换图片路径或新增项目，只需编辑此文件，无需改动 index.html
-// 图片请统一放入 ./assets/ 文件夹，若暂未放图，页面会自动显示简约渐变占位图
+// Henry Li (Li Hongda) Portfolio Configuration
+// Edit copy, image/video paths, or projects here without touching index.html
+// Place all media assets in ./assets/
 // =====================================================================
 
 window.PORTFOLIO_DATA = {
   profile: {
-    brand: "Henry Lee",
-    fullName: "Henry Lee · 李泓达",
-    badge: "Shanghai · MedTech / B2B SaaS / FinTech Product & UX",
-    headline: "Bridging Human Factors, Compliance & Business Growth.",
+    brand: "Henry Li",
+    fullName: "Henry Li (Li Hongda)",
+    badge: "Shanghai · Regulated Systems Product & UX (FinTech · MedTech · B2B SaaS)",
+    headline: "Turning Complex, Regulated Systems into Clear Products & Business Growth.",
     subheadline:
-      "Purdue HCI M.S. & Industrial Design B.S. — End-to-end product delivery spanning Siemens Healthineers CT systems, US B2B SaaS governance, and FinTech digital transformation.",
+      "Purdue HCI M.S. & Industrial Design B.S. — Specializing in high-stakes FinTech, MedTech, and B2B SaaS workflows, from lifting bank online loan conversion (35% → 65%) to Siemens Healthineers CT human factors.",
     avatar: "assets/avatar.webp",
+    introVideo: {
+      src: "assets/intro.mp4",
+      poster: "assets/avatar.webp",
+      title: "60-Second Self-Introduction",
+      subtitle: "Henry Li (Li Hongda) · Product & UX Specialist",
+    },
     location: "Shanghai, China",
     email: "lihongda1010@qq.com",
     wechat: "130 0327 8627",
@@ -20,19 +26,60 @@ window.PORTFOLIO_DATA = {
     metrics: [
       { value: "35% → 65%", label: "FinTech Online Loan Conversion" },
       { value: "+30%", label: "MedTech Usability Workflow Efficiency" },
-      { value: "10+ / 2", label: "CT UX Upgrades & SaaS Core Launches" },
+      { value: "300+ / 10+", label: "Yearly SME Clients & CT UX Upgrades" },
     ],
   },
 
   categories: [
     { id: "all", label: "All Works" },
-    { id: "ux", label: "UI / UX" },
+    { id: "ux", label: "Product & UX" },
     { id: "product", label: "Product Design" },
     { id: "concept", label: "Concept Design" },
   ],
 
   projects: [
-    // ======================== FEATURED · UI / UX ========================
+    // ======================== FEATURED · CORE CASE STUDIES ========================
+    {
+      id: "ccb-inclusive-finance",
+      featured: true,
+      nda: true,
+      category: "ux",
+      categoryLabel: "Featured · FinTech Product & UX",
+      title: "China Construction Bank · Inclusive Finance",
+      subtitle:
+        "Redesigning the end-to-end SME digital loan journey, Python risk-warning analytics, and WeCom acquisition pipeline under strict banking compliance.",
+      role: "Product Manager · Inclusive Finance Digital Transformation",
+      year: "2024 – 2025",
+      impact: "35% → 65% Online Conversion · 72h → 48h Doc Prep",
+      tags: ["FinTech", "Loan Funnel UX", "Python Risk Dashboard", "Big-Data API & WeCom", "NDA-Sanitized"],
+      cover: "assets/ccb-cover.webp",
+      accent: "#2563EB",
+      overview:
+        "Small-business borrowers applying for inclusive-finance loans faced a fragmented, paper-heavy process requiring 72 hours of document preparation and repeated branch visits. On the bank side, relationship managers relied on manual lead screening and disconnected spreadsheets to monitor post-loan risk—limiting both growth velocity and early risk detection.",
+      challenge:
+        "In regulated commercial banking, simplifying the user journey cannot weaken credit verification, audit trails, or risk governance. The core challenge was uniting three typically siloed tracks—borrower-facing UX, automated lead acquisition, and post-loan risk intelligence—into one compliant digital operating loop. (Production UI and proprietary credit policies are omitted under NDA; visual boards below reconstruct the verified architecture.)",
+      approach: [
+        "Redesigned the full inclusive-finance loan journey in Figma: audited drop-off points from pre-qualification to approval, replaced ambiguous paper requirements with a guided dynamic document checklist, and removed redundant offline handoffs—cutting document prep time from 72h to 48h and lifting online conversion from 35% to 65%.",
+        "Built a 6-metric Python risk-warning dashboard that automatically cross-checked internal loan records against multi-source external signals (cashflow variance, leverage exposure, legal alerts, invoice continuity, entity changes, and liquidity buffer), proactively flagging 3 high-risk accounts before default.",
+        "Scaled SME acquisition by integrating enterprise big-data APIs with automated WeCom (Enterprise WeChat) outreach and pre-screening rules—serving 300+ SME clients annually (40% net-new), lifting online applications by 50%, and boosting lead screening efficiency by 70%.",
+      ],
+      outcome:
+        "Delivered measurable commercial and operational impact across the full SME lending lifecycle: online conversion rose from 35% to 65%, document turnaround dropped from 72h to 48h, online applications grew 50%, screening efficiency improved 70% across 300+ annual SME clients, and 3 high-risk clients were intercepted early.",
+      gallery: [
+        {
+          src: "assets/ccb-1.webp",
+          caption: "01 · Loan Journey Blueprint (NDA-Sanitized) — Reconstructed before/after flow showing how API pre-checks and guided document checklists cut prep time from 72h to 48h and lifted conversion from 35% to 65%",
+        },
+        {
+          src: "assets/ccb-2.webp",
+          caption: "02 · 6-Metric Python Risk-Warning Dashboard (Conceptual Wireframe) — Automated multi-source cross-checking architecture that replaced manual spreadsheet audits and proactively flagged 3 high-risk accounts",
+        },
+        {
+          src: "assets/ccb-3.webp",
+          caption: "03 · Big-Data API & WeCom SME Growth Loop (NDA-Sanitized) — Automated lead pre-screening and WeCom touchpoint cadence scaling annual coverage to 300+ SMEs (+50% online apps, +70% screening efficiency)",
+        },
+      ],
+    },
     {
       id: "siemens-healthineers",
       featured: true,
@@ -228,7 +275,7 @@ window.PORTFOLIO_DATA = {
       title: "JDL Winter Olympics Logistics Robots",
       subtitle: "Modular low-carbon autonomous robot system for precise delivery in dense Olympic venues.",
       role: "Product Designer · JD Logistics",
-      year: "2020 – 2021",
+      year: "2020",
       impact: "10+ 3D Models · 5+ Modular Features",
       tags: ["Robotics", "Modular Hardware", "Rhino & KeyShot", "Low-Carbon Logistics"],
       cover: "assets/jdl-cover.webp",
@@ -310,8 +357,10 @@ window.PORTFOLIO_DATA = {
 
   experience: [
     {
+      tier: "core",
+      stageTag: "Commercial Impact · Shanghai",
       company: "China Construction Bank",
-      role: "Product Manager",
+      role: "Product Manager · Inclusive Finance",
       period: "2024.05 – 2025.09",
       location: "Shanghai",
       logo: "assets/logo-ccb.webp",
@@ -323,8 +372,10 @@ window.PORTFOLIO_DATA = {
       ],
     },
     {
+      tier: "core",
+      stageTag: "Post-Master's R&D · United States",
       company: "Siemens Healthineers",
-      role: "UX Designer",
+      role: "UX Designer · Human Factors & R&D",
       period: "2023.05 – 2024.05",
       location: "United States",
       logo: "assets/logo-siemens.webp",
@@ -336,19 +387,23 @@ window.PORTFOLIO_DATA = {
       ],
     },
     {
+      tier: "core",
+      stageTag: "Graduate Industry Project · Purdue HCI",
       company: "OnBoard Software",
-      role: "UX Designer",
+      role: "UX Designer · B2B SaaS Governance",
       period: "2022.05 – 2023.05",
       location: "United States",
       logo: "assets/logo-onboard.webp",
       initials: "OB",
       highlights: [
-        "Delivered PRDs and high-fidelity prototypes for a B2B candidate community, launching <strong>2 core differentiated features</strong>.",
-        "Led user interviews, affinity diagramming, and SWOT competitive analysis to validate the product roadmap.",
-        "Conducted heuristic evaluations and usability tests with board administrators, lifting recruitment-flow conversion.",
+        "Delivered PRDs and 10+ high-fidelity prototypes for a B2B candidate community, advancing <strong>2 core differentiated features</strong>.",
+        "Led user interviews, affinity diagramming, and SWOT competitive analysis across <strong>10+ platforms</strong> to validate the product roadmap.",
+        "Conducted heuristic evaluations and SUS usability tests with 10 board administrators, lifting recruitment-flow conversion.",
       ],
     },
     {
+      tier: "foundation",
+      stageTag: "Pre-Master's Full-Time",
       company: "Shiyu (视域)",
       role: "Product Designer",
       period: "2020.08 – 2021.08",
@@ -356,13 +411,12 @@ window.PORTFOLIO_DATA = {
       logo: "assets/logo-shiyu.webp",
       initials: "SY",
       highlights: [
-        "Delivered wayfinding signage solutions for the <strong>2023 Asian Cup Stadium (Xi'an)</strong> lounge areas, producing design drawings, CMF specs, and CAD engineering blueprints adopted into final venue design.",
-        "Developed client-aligned project proposals and collaborated with architects and engineers to author detailed task briefs covering production standards, cost, and schedules.",
-        "Built 3D models in <strong>Rhino & KeyShot</strong> and presented <strong>3–5 initial concepts</strong> weekly spanning design vision, structural elements, and market research, with one selected for final detailing.",
-        "Partnered with <strong>Zaha Hadid Architects</strong> to align materials and form language with architectural unity principles, co-authoring detailed CMF plans (CAD, materials, and mechanical structure) with CMF engineers.",
+        "Delivered wayfinding signage, CMF specs, and CAD blueprints for the <strong>2023 Asian Cup Stadium (Xi'an)</strong> lounge areas; partnered with <strong>Zaha Hadid Architects</strong> and CMF engineers to align architectural form and manufacturability.",
       ],
     },
     {
+      tier: "foundation",
+      stageTag: "Undergraduate Intern",
       company: "JD Logistics",
       role: "Product Designer (Intern)",
       period: "2020.01 – 2020.06",
@@ -370,9 +424,7 @@ window.PORTFOLIO_DATA = {
       logo: "assets/logo-jdl.webp",
       initials: "JDL",
       highlights: [
-        "Designed <strong>5+ new features</strong> for the 2022 Beijing Winter Olympics logistics robot system, integrating low-carbon goals on an existing robot platform via modular attachments for precise dense-space transport and commercial viability.",
-        "Conducted market research and <strong>20+ competitive analyses</strong> into product strengths, weaknesses, and opportunities, and built <strong>10+ Rhino/KeyShot 3D models</strong> demonstrating new features for precise dense-space transport.",
-        "Collaborated with engineers to create manufacturing manuals with detailed technical support content and authored product feasibility reports.",
+        "Designed <strong>5+ modular low-carbon features</strong> and <strong>10+ Rhino/KeyShot 3D models</strong> for the 2022 Beijing Winter Olympics logistics robot system based on 20+ competitive analyses and engineering feasibility manuals.",
       ],
     },
   ],
